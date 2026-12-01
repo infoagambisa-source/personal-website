@@ -4522,3 +4522,9 @@ section,
     color: #ffffff;
   }
 }
+
+#additional-projects { padding-top: 0; }
+
+@media (max-width: 576px) {
+  .header .logo h1 { font-size: 17px; }
+}
