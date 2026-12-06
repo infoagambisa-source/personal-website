@@ -2165,3 +2165,130 @@ section,
 #skills {
   background-color: #ffffff;
 }
+
+
+/* Darker body text (the greys were too light) and a 16px base */
+:root {
+  --default-color: #1e293b;
+}
+
+body {
+  font-size: 16px;
+}
+
+/* Tighter, consistent section spacing */
+section,
+.section {
+  padding: 80px 0;
+}
+
+@media (max-width: 768px) {
+  section,
+  .section {
+    padding: 48px 0;
+  }
+}
+
+/* About heading matches the other section titles */
+.about .intro-header h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.about .intro-header {
+  margin-bottom: 40px;
+}
+
+/* One button style everywhere (sky blue accent, pill shape) */
+.resume .text-center .btn-primary,
+.cta-button {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--accent-color);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.contact-form-card .btn.btn-primary {
+  --bs-btn-bg: var(--accent-color);
+  --bs-btn-border-color: var(--accent-color);
+  --bs-btn-hover-bg: #0284c7;
+  --bs-btn-hover-border-color: #0284c7;
+  --bs-btn-active-bg: #0284c7;
+  --bs-btn-active-border-color: #0284c7;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--accent-color);
+  --bs-btn-border-color: var(--accent-color);
+  --bs-btn-hover-bg: var(--accent-color);
+  --bs-btn-hover-border-color: var(--accent-color);
+  --bs-btn-hover-color: #ffffff;
+}
+
+/* Featured project images in one fixed frame so every card lines up */
+.portfolio .portfolio-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 320px;
+  background: #f8fbff;
+}
+
+.portfolio .portfolio-image img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .portfolio .portfolio-image {
+    height: 260px;
+  }
+}
+
+/* Skills: logo cards keep one size instead of stretching */
+.tech-logo-grid {
+  grid-template-columns: repeat(auto-fill, minmax(110px, 130px));
+  justify-content: start;
+}
+
+.tech-category > .portfolio-tech {
+  margin-bottom: 0;
+}
+
+.tech-category .tech-logo-grid.mt-3 {
+  margin-top: 18px;
+}
+
+.portfolio-tech span.learning {
+  background: transparent;
+  border-style: dashed;
+}
+
+/* Experience: less empty space, easier to scan */
+.resume .section-intro {
+  margin-bottom: 1.5rem;
+}
+
+.resume .professional-journey .experience-timeline .timeline-item {
+  margin-bottom: 2rem;
+}
+
+.resume .education-skills .education-grid .certification-section {
+  margin-top: 1.5rem;
+}
+
+.resume .section-title {
+  padding-bottom: 24px;
+}
+
+/* Capstone note under the cards */
+.case-note {
+  margin: 14px 0 0;
+  font-size: 14px;
+  font-style: italic;
+}
