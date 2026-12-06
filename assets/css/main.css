@@ -2292,3 +2292,38 @@ section,
   font-size: 14px;
   font-style: italic;
 }
+
+
+.tech-logo-grid {
+  grid-template-columns: repeat(auto-fill, 112px);
+  gap: 12px;
+  justify-content: start;
+}
+
+.tech-logo-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 112px;
+  min-height: 92px;
+  padding: 12px 8px;
+  border-radius: 14px;
+}
+
+.tech-logo-card img,
+.tech-logo-card i {
+  width: 30px;
+  height: 30px;
+  margin: 0;
+  font-size: 30px;
+  line-height: 1;
+  object-fit: contain;
+}
+
+.tech-logo-card span {
+  font-size: 12.5px;
+  line-height: 1.25;
+}
+
